@@ -6,12 +6,13 @@
     <title>Audio Visualiser</title>
 </head>
 <body>
-    <input type="file" id="file" accept="audio/*">
+    <!-- I found that without autocomplete off, it would keep the last file uploaded text
+    after a soft refresh without being able to play anything -->
+    
+    <input type="file" id="file" autocomplete="off" accept="audio/*"> 
     <audio controls id="audio"></audio>
     <canvas id="canvas" width="800" height="300"></canvas>
 
-    <script>
-        
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>
