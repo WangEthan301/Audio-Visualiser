@@ -1,0 +1,50 @@
+*   {
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(153, 208, 232);
+}
+
+#file   {
+    display:block;
+    margin: 20px auto;
+    font-size: large;
+}
+
+#file::file-selector-button {
+    width: 30em;
+    max-width: 175px;
+    height: 10em;
+    max-height: 60px;
+    background-color: burlywood;
+    border: 3px solid black;
+    border-radius: 10px;
+}
+
+#color  {
+    display: block;
+    margin: 20px auto;
+    width: 15em;
+    max-width: 125px;
+    height: 5em;
+    max-height: 30px;
+    border-radius: 8px;
+    font-size: medium;
+    color: black;
+    border: 3px solid black;
+    text-align: center;
+}
+
+#audio  {
+    display:block;
+    margin: 20px auto;
+}
+
+canvas {
+    display: block;
+    margin: 5% auto;
+    border-bottom: 1px dotted blanchedalmond; 
+    border-left: 1px dotted blanchedalmond; 
+    border-right: 1px dotted blanchedalmond; 
+}

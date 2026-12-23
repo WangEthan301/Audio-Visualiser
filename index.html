@@ -4,14 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Audio Visualiser</title>
+    <link rel="stylesheet" href="main.css">
 </head>
 <body>
     <!-- I found that without autocomplete off, it would keep the last file uploaded text
     after a soft refresh without being able to play anything -->
-    
     <input type="file" id="file" autocomplete="off" accept="audio/*"> 
     <audio controls id="audio"></audio>
-    <canvas id="canvas" width="800" height="300"></canvas>
+    <input type="text" id="color" placeholder="Enter a color!" autocomplete="off">
+    <canvas id="canvas" width="800" height="500"></canvas>
 
     <script src="script.js"></script>
 </body>
